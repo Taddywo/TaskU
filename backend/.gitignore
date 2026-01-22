@@ -1,0 +1,3 @@
+/TaskU.Api/**/bin/
+/TaskU.Api/**/obj/
+/TaskU.Api/*.db

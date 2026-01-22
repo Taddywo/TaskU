@@ -1,0 +1,9 @@
+# Ujednolicenie końców linii
+* text=auto eol=lf
+
+# Binarki - nie ruszać
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
